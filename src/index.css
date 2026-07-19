@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #0B192C;
+  --color-brand-navy-light: #1E3E62;
+  --color-brand-navy-dark: #050C16;
+  --color-brand-orange: #FF6500;
+  --color-brand-orange-light: #FF8303;
+  --color-brand-orange-dark: #D05200;
+  --color-brand-charcoal: #1F2937;
+  --color-brand-grey: #F3F4F6;
+  --color-brand-grey-light: #F9FAFB;
+  --color-brand-grey-dark: #E5E7EB;
+  
+  --font-sans: 'Inter', 'Manrope', 'sans-serif';
+}
+
+@utility glass-panel {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+@utility card-hover-effect {
+  transition: all 0.3s ease-in-out;
+  &:hover {
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+    transform: translateY(-4px);
+    border-color: rgba(255, 101, 0, 0.2);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-brand-grey-light);
+  color: var(--color-brand-charcoal);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom focus states for accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: none;
+  outline: 2px solid var(--color-brand-orange);
+  outline-offset: 2px;
+}
+
+/* Custom Scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-brand-grey);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(11, 25, 44, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-orange);
+}
